@@ -6,7 +6,9 @@ Build and run Workspace:
 
 ## Debian:
 
-Install xorg-dev, xorg, jpeg-dev.
+Install xorg-dev, xorg, jpeg-dev:
+
+    apt install xorg-dev xorg jpev-dev
 
     ./configure ; make ; sudo make install
 
