@@ -6,9 +6,13 @@ Build and run Workspace:
 
 ## Debian:
 
-Install xorg-dev, xorg, jpeg-dev:
+Install xorg-dev, xorg, jpeg-dev, git, autotools
 
-    apt install xorg-dev xorg jpev-dev
+    apt install xorg-dev xorg jpev-dev git autotools
+
+    git clone https://github.com/juddy/workspace.git
+
+    cd workspace
 
     ./configure ; make ; sudo make install
 
